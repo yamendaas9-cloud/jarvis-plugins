@@ -1,0 +1,43 @@
+{
+  "id": "wikipedia",
+  "name": "ويكيبيديا",
+  "name_en": "Wikipedia",
+  "version": "1.0",
+  "author": "JARVIS",
+  "description": "ملخص قصير لأي موضوع من ويكيبيديا العربية أو الإنجليزية.",
+  "description_en": "A short summary of any topic from Arabic or English Wikipedia.",
+  "tools": [
+    {
+      "name": "summary_ar",
+      "label": "ملخص من ويكيبيديا العربية",
+      "description": "A short summary of a topic from Arabic Wikipedia. Use the article title as written in Arabic.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Article title, e.g. البتراء",
+          "required": true
+        }
+      ],
+      "kind": "http",
+      "url": "https://ar.wikipedia.org/api/rest_v1/page/summary/{title}",
+      "pick": "extract"
+    },
+    {
+      "name": "summary_en",
+      "label": "Summary from English Wikipedia",
+      "description": "A short summary of a topic from English Wikipedia.",
+      "params": [
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Article title, e.g. Petra",
+          "required": true
+        }
+      ],
+      "kind": "http",
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/{title}",
+      "pick": "extract"
+    }
+  ]
+}

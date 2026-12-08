@@ -1,0 +1,48 @@
+{
+  "id": "quran",
+  "name": "القرآن الكريم",
+  "name_en": "The Quran",
+  "version": "1.0",
+  "author": "JARVIS",
+  "description": "نص آية بالرسم العثماني برقم السورة والآية، أو فتح السورة للاستماع.",
+  "description_en": "The exact text of an ayah by surah and ayah number, or open a surah to listen.",
+  "tools": [
+    {
+      "name": "ayah",
+      "label": "نص آية",
+      "description": "The exact Arabic text of one ayah by surah and ayah number. Quote it exactly as returned.",
+      "params": [
+        {
+          "name": "surah",
+          "type": "integer",
+          "description": "Surah number 1-114",
+          "required": true
+        },
+        {
+          "name": "ayah",
+          "type": "integer",
+          "description": "Ayah number in the surah",
+          "required": true
+        }
+      ],
+      "kind": "http",
+      "url": "https://api.alquran.cloud/v1/ayah/{surah}:{ayah}/quran-uthmani",
+      "pick": "data.text"
+    },
+    {
+      "name": "listen",
+      "label": "الاستماع لسورة",
+      "description": "Open a surah to listen to it on quran.com.",
+      "params": [
+        {
+          "name": "surah",
+          "type": "integer",
+          "description": "Surah number 1-114",
+          "required": true
+        }
+      ],
+      "kind": "url",
+      "url": "https://quran.com/{surah}"
+    }
+  ]
+}

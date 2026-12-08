@@ -1,0 +1,32 @@
+{
+  "id": "github_repo",
+  "name": "معلومات مستودع GitHub",
+  "name_en": "GitHub repository info",
+  "version": "1.0",
+  "author": "JARVIS",
+  "description": "وصف مستودع عام على GitHub ونجومه وآخر تحديث.",
+  "description_en": "A public GitHub repository's description, stars and last update.",
+  "tools": [
+    {
+      "name": "info",
+      "label": "معلومات مستودع",
+      "description": "Public facts about a GitHub repository: description, stars, language, last push.",
+      "params": [
+        {
+          "name": "owner",
+          "type": "string",
+          "description": "Owner, e.g. ggml-org",
+          "required": true
+        },
+        {
+          "name": "repo",
+          "type": "string",
+          "description": "Repository, e.g. llama.cpp",
+          "required": true
+        }
+      ],
+      "kind": "http",
+      "url": "https://api.github.com/repos/{owner}/{repo}"
+    }
+  ]
+}

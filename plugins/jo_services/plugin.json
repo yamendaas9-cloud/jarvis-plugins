@@ -1,0 +1,39 @@
+{
+  "id": "jo_services",
+  "name": "خدمات أردنية",
+  "name_en": "Jordanian services",
+  "version": "1.0",
+  "author": "JARVIS",
+  "description": "بيفتح مواقع خدمات أردنية شائعة: سند، دائرة الأحوال المدنية، أمانة عمّان، الضمان الاجتماعي.",
+  "description_en": "Opens common Jordanian service sites: Sanad, Civil Status, Amman Municipality, Social Security.",
+  "tools": [
+    {
+      "name": "sanad",
+      "label": "تطبيق سند (الحكومة الإلكترونية)",
+      "description": "Open Sanad, Jordan's e-government portal.",
+      "kind": "url",
+      "url": "https://sanad.gov.jo/"
+    },
+    {
+      "name": "civil_status",
+      "label": "الأحوال المدنية والجوازات",
+      "description": "Open the Civil Status and Passports Department site.",
+      "kind": "url",
+      "url": "https://www.cspd.gov.jo/"
+    },
+    {
+      "name": "gam",
+      "label": "أمانة عمّان الكبرى",
+      "description": "Open the Greater Amman Municipality site.",
+      "kind": "url",
+      "url": "https://www.ammancity.gov.jo/"
+    },
+    {
+      "name": "ssc",
+      "label": "الضمان الاجتماعي",
+      "description": "Open the Social Security Corporation site.",
+      "kind": "url",
+      "url": "https://www.ssc.gov.jo/"
+    }
+  ]
+}

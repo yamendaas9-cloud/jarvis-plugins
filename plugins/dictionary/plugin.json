@@ -1,0 +1,26 @@
+{
+  "id": "dictionary",
+  "name": "قاموس إنجليزي",
+  "name_en": "English dictionary",
+  "version": "1.0",
+  "author": "JARVIS",
+  "description": "معنى كلمة إنجليزية ونطقها وأمثلة (من dictionaryapi.dev المجاني).",
+  "description_en": "Meaning, pronunciation and examples of an English word (free dictionaryapi.dev).",
+  "tools": [
+    {
+      "name": "define",
+      "label": "معنى كلمة إنجليزية",
+      "description": "Definitions, phonetics and examples of an English word.",
+      "params": [
+        {
+          "name": "word",
+          "type": "string",
+          "description": "An English word, e.g. serendipity",
+          "required": true
+        }
+      ],
+      "kind": "http",
+      "url": "https://api.dictionaryapi.dev/api/v2/entries/en/{word}"
+    }
+  ]
+}

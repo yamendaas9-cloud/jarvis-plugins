@@ -1,0 +1,65 @@
+{
+  "store": 1,
+  "plugins": [
+    {
+      "id": "dictionary",
+      "version": "1.0",
+      "name": "قاموس إنجليزي",
+      "name_en": "English dictionary",
+      "description": "معنى كلمة إنجليزية ونطقها وأمثلة (من dictionaryapi.dev المجاني).",
+      "description_en": "Meaning, pronunciation and examples of an English word (free dictionaryapi.dev).",
+      "author": "JARVIS",
+      "url": "plugins/dictionary/plugin.json",
+      "sha256": "7d7b5a49e550cc3d37e270433d3d55a79ccc3db8e873ac672928f879cb6850b2",
+      "size": 836
+    },
+    {
+      "id": "github_repo",
+      "version": "1.0",
+      "name": "معلومات مستودع GitHub",
+      "name_en": "GitHub repository info",
+      "description": "وصف مستودع عام على GitHub ونجومه وآخر تحديث.",
+      "description_en": "A public GitHub repository's description, stars and last update.",
+      "author": "JARVIS",
+      "url": "plugins/github_repo/plugin.json",
+      "sha256": "8f0e78aba970f35c503ccdfcaaa947d0875fa965cdef56c0967771dc5d0a504a",
+      "size": 957
+    },
+    {
+      "id": "jo_services",
+      "version": "1.0",
+      "name": "خدمات أردنية",
+      "name_en": "Jordanian services",
+      "description": "بيفتح مواقع خدمات أردنية شائعة: سند، دائرة الأحوال المدنية، أمانة عمّان، الضمان الاجتماعي.",
+      "description_en": "Opens common Jordanian service sites: Sanad, Civil Status, Amman Municipality, Social Security.",
+      "author": "JARVIS",
+      "url": "plugins/jo_services/plugin.json",
+      "sha256": "478dc42733f7f2c1e592a96e30f0ac009cf38bcf8e720d6d9395e72a0d3fd7c0",
+      "size": 1377
+    },
+    {
+      "id": "quran",
+      "version": "1.0",
+      "name": "القرآن الكريم",
+      "name_en": "The Quran",
+      "description": "نص آية بالرسم العثماني برقم السورة والآية، أو فتح السورة للاستماع.",
+      "description_en": "The exact text of an ayah by surah and ayah number, or open a surah to listen.",
+      "author": "JARVIS",
+      "url": "plugins/quran/plugin.json",
+      "sha256": "310d7d083ed2af015fcf270c0260d61c39c2f96827a13d2b64f332d7bf9f3197",
+      "size": 1416
+    },
+    {
+      "id": "wikipedia",
+      "version": "1.0",
+      "name": "ويكيبيديا",
+      "name_en": "Wikipedia",
+      "description": "ملخص قصير لأي موضوع من ويكيبيديا العربية أو الإنجليزية.",
+      "description_en": "A short summary of any topic from Arabic or English Wikipedia.",
+      "author": "JARVIS",
+      "url": "plugins/wikipedia/plugin.json",
+      "sha256": "ea34a017a6440f6ad7b595a82e25428257d5976a9552b95cf51bdc9820f443fb",
+      "size": 1354
+    }
+  ]
+}
